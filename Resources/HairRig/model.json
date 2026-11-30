@@ -1,0 +1,74 @@
+[
+  {
+    "texture": "lock-00",
+    "name": "右胸前发",
+    "x": 1168,
+    "y": 340,
+    "phase": 0.0,
+    "side": -1
+  },
+  {
+    "texture": "lock-01",
+    "name": "左胸前发",
+    "x": 752,
+    "y": 346,
+    "phase": 0.76,
+    "side": 1
+  },
+  {
+    "texture": "lock-02",
+    "name": "右后发",
+    "x": 1243,
+    "y": 306,
+    "phase": 1.52,
+    "side": -1
+  },
+  {
+    "texture": "lock-03",
+    "name": "左外发",
+    "x": 0,
+    "y": 440,
+    "phase": 2.28,
+    "side": 1
+  },
+  {
+    "texture": "lock-04",
+    "name": "左后发",
+    "x": 0,
+    "y": 320,
+    "phase": 3.04,
+    "side": 1
+  },
+  {
+    "texture": "lock-05",
+    "name": "右鬓发",
+    "x": 1331,
+    "y": 148,
+    "phase": 3.8,
+    "side": -1
+  },
+  {
+    "texture": "lock-06",
+    "name": "左鬓发",
+    "x": 492,
+    "y": 126,
+    "phase": 4.56,
+    "side": 1
+  },
+  {
+    "texture": "lock-07",
+    "name": "右刘海",
+    "x": 1117,
+    "y": 0,
+    "phase": 5.32,
+    "side": -1
+  },
+  {
+    "texture": "lock-08",
+    "name": "左刘海",
+    "x": 838,
+    "y": 0,
+    "phase": 6.08,
+    "side": 1
+  }
+]
