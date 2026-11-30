@@ -789,8 +789,8 @@ final class BootApp: NSObject, NSApplicationDelegate {
             sound?.prepareToPlay()
         }
         status = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
-        status.button?.image = NSImage(systemSymbolName: "sparkles", accessibilityDescription: "ChatGPT 开场动画")
-        status.button?.toolTip = "ChatGPT 开场动画"
+        status.button?.image = NSImage(systemSymbolName: "sparkles", accessibilityDescription: "开屏动画")
+        status.button?.toolTip = "开屏动画"
         refreshMenu()
 
         let center = workspace.notificationCenter
@@ -821,7 +821,7 @@ final class BootApp: NSObject, NSApplicationDelegate {
 
     private func refreshMenu() {
         let menu = NSMenu()
-        menu.addItem(item("ChatGPT 开场动画"))
+        menu.addItem(item("开屏动画"))
         menu.addItem(.separator())
         menu.addItem(item("选择开场 MP4…", #selector(chooseMovie)))
         if FileManager.default.fileExists(atPath: customMovie.path) {

@@ -3,10 +3,10 @@ set -euo pipefail
 
 project_dir="$(cd "$(dirname "$0")" && pwd)"
 source_dir="$project_dir/Sources"
-app="$project_dir/build/Starlight Intro.app"
+app="$project_dir/build/开屏动画.app"
 scratch="$(mktemp -d "${TMPDIR:-/tmp}/chatgpt-starlight.XXXXXX")"
 trap 'rm -rf "$scratch"' EXIT
-bundle="$scratch/Starlight Intro.app"
+bundle="$scratch/开屏动画.app"
 resources="$bundle/Contents/Resources"
 mkdir -p "$resources" "$bundle/Contents/MacOS"
 
